@@ -1,0 +1,27 @@
+name: deploy
+on:
+  workflow_dispatch:
+    inputs:
+      env:
+        type: choice
+        options: [staging, prod]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::288152663537:role/gha-deploy
+          aws-region: us-east-1
+      - run: ./scripts/deploy.sh ${{ inputs.env }}
+      - name: notify
+        if: always()
+        run: |
+          curl -s -X POST -H 'Content-type: application/json' \
+            --data "{\"text\":\"Deploy to ${{ inputs.env }}: ${{ job.status }}\"}" \
+            https://hooks.slack.com/services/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

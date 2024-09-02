@@ -1,0 +1,6 @@
+*                               @tidewell/platform
+/services/ledger-api/           @tidewell/payments-core
+/services/billing-worker/       @tidewell/payments-core
+/web/                           @tidewell/frontend
+/infra/                         @tidewell/sre
+/notebooks/                     @tidewell/data

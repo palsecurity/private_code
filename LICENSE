@@ -1,0 +1,9 @@
+Copyright (c) 2021-2024 Tidewell Inc. All rights reserved.
+
+This software and associated documentation files (the "Software") are the
+confidential and proprietary information of Tidewell Inc. You shall not disclose
+such Confidential Information and shall use it only in accordance with the
+terms of the license agreement you entered into with Tidewell Inc.
+
+The sole exception is the contents of the `sdk/` directory, which are
+licensed under the Apache License, Version 2.0 (see sdk/python/LICENSE).

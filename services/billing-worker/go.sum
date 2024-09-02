@@ -1,0 +1,12 @@
+github.com/aws/aws-sdk-go-v2 v1.30.3 h1:N2L76oSQaTfUs5TmCZma4gWDTAN7SheSqZWPUj6q//0=
+github.com/aws/aws-sdk-go-v2 v1.30.3/go.mod h1:Ethi4XIXTcNcAKmjmQU3G7F5Rggleb3/PsuSSJsKU44=
+github.com/aws/aws-sdk-go-v2/config v1.27.27 h1:phMVImXXv49PBZgeb3HjO6c4N8svKJJfDOrrtoy/rUE=
+github.com/aws/aws-sdk-go-v2/config v1.27.27/go.mod h1:IkVb9AmeXvcTCowH/lKm+R+40owRJzxgfKRkZex6KBc=
+github.com/aws/aws-sdk-go-v2/credentials v1.17.27 h1:Sp/oPKDdQ+nlUj9aOrKJRciIFG77Hdq6HF9eQBgzUq0=
+github.com/aws/aws-sdk-go-v2/credentials v1.17.27/go.mod h1:VMLz9MyiIE0QanTq8oGx7H14t9nCY81J33n0q5NVYhc=
+github.com/aws/aws-sdk-go-v2/service/sqs v1.34.3 h1:zCkW+lmx7l74HYmG+qTU2yZGwqt4/GSGrWHxD9GClfc=
+github.com/aws/aws-sdk-go-v2/service/sqs v1.34.3/go.mod h1:AYEXn84QJH0qb7ZDv3OkHECU82qxGQvDM5lSbhV2R9U=
+github.com/jackc/pgx/v5 v5.6.0 h1:emNgTzeeyw88E40+F5Az1ADrYrR6DUMxd8Xj3kOtu4I=
+github.com/jackc/pgx/v5 v5.6.0/go.mod h1:OSAmGerfVFb0tMOL+FQPS85Q8i6CmiSKvqaTGFYViDw=
+github.com/shopspring/decimal v1.4.0 h1:W9DiTiR8MwR5xQKhODqw1/2tIqFJiB7zVBBU/FZTdvE=
+github.com/shopspring/decimal v1.4.0/go.mod h1:VtmsNIcRccf0/0yuSaeWqF6MZ27DnoBbNbXQRlSQhAo=

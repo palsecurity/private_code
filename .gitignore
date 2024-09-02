@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Go
+/services/billing-worker/bin/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+!config/certs/README.md
+
+# Logs
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+.DS_Store
+.idea/
+.vscode/
