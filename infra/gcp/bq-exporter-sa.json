@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "tidewell-analytics-prod",
+  "private_key_id": "e98968fbaa4c6491e01f61b8308fceb1844e78c2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCdIgD2osOkb9Cl\n+S2xyU8wjuYFULXQW/aMy8HLqf7glN+yp+p2DPBzF4OvBcZjCzk36Ca+SKzIV48M\ndYR9+qqzQNDsDB9ZlYvuKWucq5QunkkQr8/1/pkoDMZ/O7txxXCottz8NaBPyMVo\niYmFtbwqVIcVcAUkABFeD0O5YmzrNc9syix7z7Tvi9rWnjBKGLfJmz+aOdVbv0FL\nBkuLlGM3hfeiSErxoN1Q1c6YRuwmC6ySrwy+Mf1KTfPUjaBRKk+IheYtRkttsYaF\nDVkqod70ZIYIaGPoXYiT/DBS8/AvLsp5sKsuhQByMq+lrbZlYz5vVZQ/96J6BJfN\nXe8ISS6TAgMBAAECggEAHoMZ2MqmXunvhCssulcy72TwOZwAkiMpbxGp4hhyi72c\n6p48owvELTUltvjSGy10wOxtiYmnM4f9GRhA0A260/AEIbIA7G5jq62TXerbbWoD\nGiBpq4TyzJoeeVpp/Z+vTrOjmb34EUYVP0Vl1PcDQN0FFh6YgPMabD9ekUMRj2Kn\nmF7U9ZLFdPr7dlJR304f4fayIdVCKFCZd7ekSHSctDaCVWy8Sp7bWEBo5tNP7llR\nUF3dsq0HaLmW0xuhULG8AZItrn5sEb0dNT2DimcoJcY1ILFGXDfZAmrYzp6iHEf6\nMVz/KSMmjYs0QNQGcL+WK+r0k6RKHgYETnYypND8gQKBgQDSKb/jY7+ljx4SGtDt\ntkMQcWCACfpNWfXv1F0IU9LEN8xemBUrLDYxkhhAQG2Wz9aMnBgwZmPP8sGC/Qyy\n8Zm9NDbXdg/L5Q70a7vCqilTMpx9Pf+++XGKzxIw/6NQhcUXjwP0pONZHq/DwyZl\nOKnkUANzlsL49xcgSBCBYjSiYQKBgQC/Z1yTHSMwp243v9RWTIrgrKA2hUbk31UC\nmew/9P4RPi6K///VUEbIuwD2cLVZpgD9fYF0pxbV4ZtV/h4l0CeXNiFy4Z2u9vgg\nWq6hU3oQTfweDjuaUnP+NNgRuPQnjJB5PIYo4D74I7hQbOxQzAtodILCQ2ZasIIo\n79QGOwddcwKBgQC3dqC/pWU45v4OOgCnc1OKOB9QxuUNv3m1moJ4cYxtpHQxI7xf\nCuJoVav78wJ4BAm8h8uJ/OgnMTkC21rJn6VhCQLTBop1qQlsD9xB7H/U1DrODmCC\n24jl7yxnP9LWyWAr17pRR9v8AZDYaTTMajHNUJgiwLqF0lYK5T4bZJqkIQKBgFpZ\nmEF5h5r37fcy/jCegQ/9bMNPtl9jbOWFcxfdtfC9wYqrvUAcXM10OMgb+/8NdXoz\nPGCsXwMnNAQrqF+BGq8uRivMhHqK6iWbqMNOfFgl99TYMxptwYNFvpjfDaF9oNUZ\n1NqGwDKx6ddNE2AwcVIlbXP2DOLSXx6j1xn500gxAoGBAL2bIXCRw1FYsOns6Eo5\nIqNGUO0Em8lhW3xmM+mdBT3UQby3kU9iA7n9jSEr8nrZpGj/I+/Z1tF+j2zlkO3h\nH/5AIg4NCaNZa/NzWfNPlFCHUBRuTc5tP+HJC9Ofy8pPWIViaKouCy6dVNNp7qqR\nvnZ3QRX5P5nfihGI84mFstCO\n-----END PRIVATE KEY-----\n",
+  "client_email": "bq-exporter@tidewell-analytics-prod.iam.gserviceaccount.com",
+  "client_id": "225374844376889160277",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bq-exporter%40tidewell-analytics-prod.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

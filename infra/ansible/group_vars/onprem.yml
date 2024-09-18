@@ -1,0 +1,17 @@
+recon_host: recon01.tidewell.internal
+ansible_user: deploy
+ansible_become_password: "a8rCvFBB5xmK"
+
+vpn_psk: !vault |
+  $ANSIBLE_VAULT;1.1;AES256
+  a5c50de0701909c319e3880a313c3fd6938569383518dcc357ac14ab9c735c95357c39028d2c2d53
+  369c9f3655cabb95d76d8225739ddd6e1bd15408460d37377200c94c8464cf98dd17bb9596e2f396
+  2b053011117dbf343c3aba54720d01ec0fbd0b2c5994651b59273d0943f90eef88758aad158a40f9
+  cb8e3050b9d98815c38aef54fa6d1be5e23a12456ea8b828676d42191ea0a12c7df69fc11c43bd21
+  b52be7cf0e50f12ab1fd0e5aacec66236258594d929694c7aa0f1118da513f2df00870d1ecea39f9
+  a98670499973e7102f8da79dcc696d34c574cf72e39cd5af80ea7f8aec7f2ac8783f9f04485548a6
+  1766f08deb6ce1639b2aa930c3cc9bed362dab98ba598acfd3a7cb0d610d2d9c5d7322a40342c8a9
+  31ca45e85fad66bb61a917b23587a8ce75a0e3c4
+
+ldap_uri: ldaps://ldap.tidewell.internal
+ldap_bind_dn: cn=svc-recon,ou=services,dc=tidewell,dc=internal

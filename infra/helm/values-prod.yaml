@@ -1,0 +1,18 @@
+replicaCount: 3
+image:
+  repository: ledger-api
+  tag: "2024.11.2"
+
+datadog:
+  enabled: true
+  site: datadoghq.com
+  apiKey: a2c0bf26fdaf11810ff22d3006922dfa
+  appKey: e41fc515ad6b69809b538eac16267a3618191e70
+
+ingress:
+  host: api.tidewell-pay.com
+  tls: true
+
+resources:
+  requests: { cpu: 500m, memory: 512Mi }
+  limits:   { cpu: "2", memory: 1Gi }

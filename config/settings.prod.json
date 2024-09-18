@@ -1,0 +1,37 @@
+{
+  "env": "prod",
+  "api": {
+    "host": "api.tidewell-pay.com",
+    "port": 8080
+  },
+  "redis": {
+    "host": "redis-prod.tidewell.internal",
+    "port": 6380,
+    "tls": true,
+    "password": "mm8xt1257ns7tanX9By5Kes0XWyfI98N"
+  },
+  "amqp": {
+    "url": "amqps://ledger:rWIRjLAoPuEssJb5QZ@mq-prod.tidewell.internal:5671/ledger"
+  },
+  "email": {
+    "provider": "sendgrid",
+    "apiKey": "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",
+    "from": "billing@tidewell-pay.com"
+  },
+  "slack": {
+    "botToken": "xoxb-536317983748-7329039469640-4sgpTs6AYotYhstbdS6w4zqI",
+    "alertsChannel": "#payments-alerts"
+  },
+  "llm": {
+    "provider": "openai",
+    "apiKey": "sk-proj-cLf4i1_XZnXylvPfOJD3Xq_I9oawNzg946d9FPoVIVtcADONT3BlbkFJ0hzxsTeeD5q9hcisApEfUXcEKfs889Ek2UWvIfWr9eN0Gjwg",
+    "model": "gpt-4o-mini",
+    "purpose": "invoice line-item categorization"
+  },
+  "storage": {
+    "azureConnectionString": "DefaultEndpointsProtocol=https;AccountName=tidewellarchive;AccountKey=mthR4lEYiuXaj2YyUBo76HHiFDxNnH8w3s7zN4KmC6vHwUQESfkxwq70L9c1l+CMZSeNiVVAc3f/DLYWRDgknw==;EndpointSuffix=core.windows.net"
+  },
+  "webhooks": {
+    "signingSecret": "bbdf7784fde32242a3e875d5ef5db13f22665ac27e5c1278bda2200fe259b2f7"
+  }
+}

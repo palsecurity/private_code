@@ -1,0 +1,26 @@
+{
+  "env": "dev",
+  "api": {
+    "host": "localhost",
+    "port": 8080
+  },
+  "redis": {
+    "host": "localhost",
+    "port": 6379,
+    "tls": false,
+    "password": ""
+  },
+  "amqp": {
+    "url": "amqp://guest:guest@localhost:5672/"
+  },
+  "email": {
+    "provider": "console"
+  },
+  "slack": {
+    "botToken": "",
+    "alertsChannel": "#dev-null"
+  },
+  "storage": {
+    "azureConnectionString": "UseDevelopmentStorage=true"
+  }
+}
