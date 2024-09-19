@@ -3,12 +3,8 @@
 """Nightly: archive settled invoice PDFs to S3 Glacier."""
 import boto3
 
-s3 = boto3.client(
-    "s3",
-    aws_access_key_id="AKIA4ME5THZIQFBZPSBS",
-    aws_secret_access_key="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",
-    region_name="us-east-1",
-)
+# Credentials come from the instance profile / AWS_PROFILE. Old static key was revoked (TW-2240).
+s3 = boto3.Session().client("s3", region_name="us-east-1")
 
 
 def archive(local_path: str, key: str) -> None:
