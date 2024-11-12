@@ -1,0 +1,7 @@
+2024-11-12T09:14:02.118Z INFO  uvicorn.access 10.42.3.17:51544 - "GET /healthz HTTP/1.1" 200
+2024-11-12T09:14:05.902Z DEBUG app.routers.invoices request headers={'host': 'api.tidewell.internal', 'authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c3JfbjJuNWNvNTJuaHVlZHoiLCJlbWFpbCI6Im9wcy1hZG1pbkB0aWRld2VsbC1wYXkuY29tIiwicm9sZSI6ImFkbWluIiwibXJjIjoibXJjX25rOGtuMGM2eXN6dWhwIiwiaWF0IjoxNzMxNDAwMDAwLCJleHAiOjE3MzE0MDM2MDB9.DPiowviywp37jsdgRgfrcCDG-BvKc1Ca1tcogwjub9s', 'user-agent': 'python-httpx/0.27.0', 'idempotency-key': '4b2acf25-520e-4862-869c-6410314af8e5'}
+2024-11-12T09:14:05.940Z DEBUG app.services.risk_scoring features={'log_amount_usd': 7.31, 'customer_age_days': 212, 'prior_chargebacks': 0} score=0.1874 decision=allow
+2024-11-12T09:14:06.011Z DEBUG app.routers.customers loaded customer cus_8fJ2kq1L name='Donald Coffey' email=donald_coffey32@fenwayparts.biz phone='(213) 555-0180' dob=1956-07-20
+2024-11-12T09:14:06.433Z WARN  app.integrations.stripe_client retrying PaymentIntent.create attempt=2 reason=rate_limit
+2024-11-12T09:14:07.120Z ERROR app.integrations.email SendGrid 401 for key SG.tomEdRXJOFW08KELNnTmms.**** — check SENDGRID_API_KEY
+2024-11-12T09:14:09.556Z INFO  uvicorn.access 10.42.3.17:51544 - "POST /v1/invoices HTTP/1.1" 200

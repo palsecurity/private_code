@@ -1,0 +1,327 @@
+[
+  {
+    "merchant_id": "mrc_dwuty2acw2a4k6",
+    "beneficial_owner": {
+      "name": "Rosmarie Finke-Eimer",
+      "dob": "1982-09-15",
+      "nationality": "DE",
+      "passport_no": "CQ67M1FFT",
+      "address": "Jonas-Pechel-Weg 7-8, 99401 Erbisdorf"
+    },
+    "iban": "DE54503395475628424996",
+    "vat_id": "DE098471318",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_3xeiwvf70kfni0",
+    "beneficial_owner": {
+      "name": "Vincenzo Schüler MBA.",
+      "dob": "1982-06-23",
+      "nationality": "DE",
+      "passport_no": "CVRD84H62",
+      "address": "Radischgasse 8-4, 08764 Dinslaken"
+    },
+    "iban": "DE14430510173274509231",
+    "vat_id": "DE183587136",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_j5523qams5zt8z",
+    "beneficial_owner": {
+      "name": "Evangelos Holsten",
+      "dob": "1980-03-21",
+      "nationality": "DE",
+      "passport_no": "CO2LCE1EI",
+      "address": "Hartungstr. 9986, 74357 Badoberan"
+    },
+    "iban": "DE90685634083327591339",
+    "vat_id": "DE900914833",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_znw67rgpqft9rp",
+    "beneficial_owner": {
+      "name": "Wenzel Reising-Wernecke",
+      "dob": "1983-12-08",
+      "nationality": "DE",
+      "passport_no": "C3L0SI3XM",
+      "address": "Istvan-Koch II-Allee 3/2, 90932 Gransee"
+    },
+    "iban": "DE90710206903153873224",
+    "vat_id": "DE650581716",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_lzcqf6ua59p18y",
+    "beneficial_owner": {
+      "name": "Roland Segebahn",
+      "dob": "1998-02-01",
+      "nationality": "DE",
+      "passport_no": "C1QRBD2EO",
+      "address": "Steffi-Benthin-Platz 3/3, 56052 Belzig"
+    },
+    "iban": "DE05445749379819332847",
+    "vat_id": "DE245665840",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_zxqy5gplj5uwgo",
+    "beneficial_owner": {
+      "name": "Bernward Zahn",
+      "dob": "1986-10-28",
+      "nationality": "DE",
+      "passport_no": "CHEDJQWCT",
+      "address": "Krokerplatz 67-99, 19004 Querfurt"
+    },
+    "iban": "DE37375757561007181395",
+    "vat_id": "DE673298125",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_gdw2dnsjgrx33j",
+    "beneficial_owner": {
+      "name": "Alla Schleich",
+      "dob": "2000-11-02",
+      "nationality": "DE",
+      "passport_no": "C1ZBK58FZ",
+      "address": "Cindy-Rohleder-Gasse 4969, 44287 Waldmünchen"
+    },
+    "iban": "DE29811102051875235424",
+    "vat_id": "DE365933353",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_y9268dj2me3q9b",
+    "beneficial_owner": {
+      "name": "Hilde Keudel MBA.",
+      "dob": "1959-07-25",
+      "nationality": "DE",
+      "passport_no": "CUOWKHGQ8",
+      "address": "Flantzallee 71-33, 05792 Ilmenau"
+    },
+    "iban": "DE22378950584379953350",
+    "vat_id": "DE521940556",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_wxpog0o2cmvfx8",
+    "beneficial_owner": {
+      "name": "Univ.Prof. Apollonia Bolzmann",
+      "dob": "1983-10-07",
+      "nationality": "DE",
+      "passport_no": "CFJUCLE42",
+      "address": "Schlosserweg 986, 86986 Uffenheim"
+    },
+    "iban": "DE62198653415603408701",
+    "vat_id": "DE179203140",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_zwgtdz8z0ne4bh",
+    "beneficial_owner": {
+      "name": "Dimitri Hellwig MBA.",
+      "dob": "1971-04-09",
+      "nationality": "DE",
+      "passport_no": "CY9BJQ7GR",
+      "address": "Laszlo-Fliegner-Gasse 511, 01994 Wolgast"
+    },
+    "iban": "DE61387566444057710096",
+    "vat_id": "DE066790218",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_9lgmn516fbm74w",
+    "beneficial_owner": {
+      "name": "Univ.Prof. Marie Nohlmans B.Sc.",
+      "dob": "1964-02-15",
+      "nationality": "DE",
+      "passport_no": "CG9CDQGRX",
+      "address": "Hellwigplatz 7825, 02985 Zerbst"
+    },
+    "iban": "DE85815467639002240614",
+    "vat_id": "DE897529132",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_wyztdiblzmr3wf",
+    "beneficial_owner": {
+      "name": "Ing. Robert Segebahn",
+      "dob": "1962-08-17",
+      "nationality": "DE",
+      "passport_no": "C2PB78BDD",
+      "address": "Pieperallee 78-48, 45476 Mellrichstadt"
+    },
+    "iban": "DE72508031440286637274",
+    "vat_id": "DE611898156",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_402cty8oypmokh",
+    "beneficial_owner": {
+      "name": "Hans-Dietrich Steckel-Thies",
+      "dob": "1985-02-23",
+      "nationality": "DE",
+      "passport_no": "CKS4ZQUBJ",
+      "address": "Türkan-Naser-Gasse 468, 15843 Neuss"
+    },
+    "iban": "DE49829763211198470026",
+    "vat_id": "DE359682788",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_ix64ffgc9ixqp0",
+    "beneficial_owner": {
+      "name": "Helma Kobelt",
+      "dob": "2000-09-03",
+      "nationality": "DE",
+      "passport_no": "CMU8FNODF",
+      "address": "Gülay-Lange-Ring 28/74, 81721 Lobenstein"
+    },
+    "iban": "DE49222591605824983438",
+    "vat_id": "DE751639035",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_uoryjl67umoc1h",
+    "beneficial_owner": {
+      "name": "Apollonia Gude-Binner",
+      "dob": "1985-05-04",
+      "nationality": "DE",
+      "passport_no": "CRCY975JU",
+      "address": "Gilbert-Bien-Straße 1833, 11428 Schwäbisch Hall"
+    },
+    "iban": "DE37981532505612497622",
+    "vat_id": "DE167373508",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_8m01ef8uny8cln",
+    "beneficial_owner": {
+      "name": "Hans-Martin Gorlitz",
+      "dob": "1960-01-13",
+      "nationality": "DE",
+      "passport_no": "CJWBZ6THM",
+      "address": "Heringplatz 252, 18277 Garmisch-Partenkirchen"
+    },
+    "iban": "DE79559729050076159782",
+    "vat_id": "DE258389154",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_ugxy6dwm9i6ze2",
+    "beneficial_owner": {
+      "name": "Ricardo Trüb MBA.",
+      "dob": "1994-11-14",
+      "nationality": "DE",
+      "passport_no": "CYK3W10X0",
+      "address": "Eugenia-Hentschel-Weg 87/65, 99253 Melsungen"
+    },
+    "iban": "DE24586796057348607338",
+    "vat_id": "DE537811653",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_uqtoxcu9y6wh02",
+    "beneficial_owner": {
+      "name": "Christel Roskoth",
+      "dob": "1966-07-09",
+      "nationality": "DE",
+      "passport_no": "CG3UZ931J",
+      "address": "Hellwigstraße 1, 30826 Heinsberg"
+    },
+    "iban": "DE20877339789285055822",
+    "vat_id": "DE971078686",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_gvlmaeq4j1u43t",
+    "beneficial_owner": {
+      "name": "Prof. Hermann Hahn B.Sc.",
+      "dob": "1992-10-02",
+      "nationality": "DE",
+      "passport_no": "CEQ5E4IZ4",
+      "address": "Austermühlegasse 3/7, 92700 Gotha"
+    },
+    "iban": "DE10996893910606335310",
+    "vat_id": "DE982077119",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_tzhabw5iaubqt0",
+    "beneficial_owner": {
+      "name": "Dr. Reimar Lehmann MBA.",
+      "dob": "1959-05-31",
+      "nationality": "DE",
+      "passport_no": "CJUZUA9DL",
+      "address": "Anatol-Niemeier-Platz 6/9, 04951 Malchin"
+    },
+    "iban": "DE45183651174370991329",
+    "vat_id": "DE415395730",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_7tms8tcfdfbtas",
+    "beneficial_owner": {
+      "name": "Ing. Claus Trupp",
+      "dob": "1977-04-03",
+      "nationality": "DE",
+      "passport_no": "CT8AIXD67",
+      "address": "Hethurstr. 16, 43283 Staffelstein"
+    },
+    "iban": "DE80400527085176192820",
+    "vat_id": "DE183732710",
+    "kyc_status": "approved"
+  },
+  {
+    "merchant_id": "mrc_hhuny8ty4ey5k3",
+    "beneficial_owner": {
+      "name": "Lore Stahr",
+      "dob": "1971-01-13",
+      "nationality": "DE",
+      "passport_no": "CTOPA50VE",
+      "address": "Killerplatz 5/8, 50242 Bremen"
+    },
+    "iban": "DE68353863797038637728",
+    "vat_id": "DE930360707",
+    "kyc_status": "pending"
+  },
+  {
+    "merchant_id": "mrc_qhm11tjbpf4i0i",
+    "beneficial_owner": {
+      "name": "Dörthe Mühle",
+      "dob": "1999-12-23",
+      "nationality": "DE",
+      "passport_no": "CUBAT0OFO",
+      "address": "Margaretha-Weitzel-Gasse 87/67, 75109 Schwabmünchen"
+    },
+    "iban": "DE92721706228519821476",
+    "vat_id": "DE056745460",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_9eh8f7e1j5g2x8",
+    "beneficial_owner": {
+      "name": "Gesche Tröst MBA.",
+      "dob": "1971-05-21",
+      "nationality": "DE",
+      "passport_no": "CZ4UTJFAH",
+      "address": "Isa-Jüttner-Ring 42, 68595 Wiedenbrück"
+    },
+    "iban": "DE38243581737830086723",
+    "vat_id": "DE098882455",
+    "kyc_status": "manual_review"
+  },
+  {
+    "merchant_id": "mrc_6vr5395kz2apfn",
+    "beneficial_owner": {
+      "name": "Klaus-Jürgen Heuser-Schönland",
+      "dob": "1996-06-08",
+      "nationality": "DE",
+      "passport_no": "CA76ZKW9Q",
+      "address": "Kruschwitzstr. 6/4, 17052 Bautzen"
+    },
+    "iban": "DE25710456436907040383",
+    "vat_id": "DE488749711",
+    "kyc_status": "manual_review"
+  }
+]

@@ -1,0 +1,251 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,ssn,street,city,state,zip,card_number,card_exp,lifetime_value_usd
+cus_98lq4d8qk86zws,Michelle,Jacobs,michelle_jacobs91@fenwayparts.biz,(848) 555-0181,2003-06-20,809-00-3713,846 Austin Radial Apt. 858,Johnsonview,ME,24328,5589737341293179,08/28,21989.71
+cus_rwane3dxm2h78j,Pamela,Johnson,pamela.johnson24@kestrelmail.com,(236) 555-0149,1983-12-26,000-54-8656,7128 Chen Islands,Boothborough,NY,23045,5350408445624472,05/30,8468.32
+cus_ft1ud7qo966o8x,Nichole,Nelson,nichole.nelson18@orchardline.io,(460) 555-0107,1971-04-08,000-45-0924,89284 Mcgrath Fork Suite 191,Alyssamouth,CT,43507,5344717798594231,02/31,13080.31
+cus_w4b4azvzwnzpj7,Jasmine,Berry,jasmine.berry83@orchardline.io,(880) 555-0147,1973-08-16,853-64-0000,973 Young Cove Apt. 931,Morseborough,NE,98392,5147128656238242,12/31,7492.94
+cus_yyw3wh97f4hb19,Charles,Watkins,charleswatkins23@mailfern.net,(545) 555-0123,2002-12-31,666-15-2773,579 Rogers Dam Apt. 311,Cameronfort,ME,05680,370506325436191,08/30,16878.04
+cus_nudi3jj2328720,Seth,Hale,seth.hale99@kestrelmail.com,(822) 555-0174,1978-11-16,666-18-1264,870 Lee Gateway Apt. 653,Lynnstad,LA,11054,370506325436191,08/27,15794.13
+cus_1o5lcud36b66bx,Jeffrey,Cabrera,jeffrey.cabrera50@fenwayparts.biz,(594) 555-0189,1999-03-30,287-73-0000,0844 Price Green,Tyroneland,PR,26629,6011727566773494,03/26,24047.94
+cus_pfdmrqzkj4647b,Jessica,Rodriguez,jessicarodriguez38@orchardline.io,(369) 555-0126,1995-10-02,000-15-2262,547 Elliott Harbors Suite 798,Owenschester,VT,82036,5361915579752929,07/26,23988.28
+cus_rjzvfn83y1k8c9,David,Smith,david_smith38@fenwayparts.biz,(306) 555-0176,1954-07-08,666-05-7050,7481 Victoria View,Owensmouth,OR,96137,6011587044260699,11/27,24706.51
+cus_ff05e2d0mquyp6,Patrick,Cuevas,patrick.cuevas98@kestrelmail.com,(585) 555-0142,1969-06-27,666-05-6560,11895 Franklin Orchard,Wagnerborough,PW,71224,6011958351579179,01/26,24528.34
+cus_a9996cwqy5wvs6,Kevin,Thomas,kevin.thomas7@orchardline.io,(588) 555-0142,1966-06-28,666-18-2309,5005 Monica Creek Apt. 621,West Katherine,IA,53019,5351102587942661,06/29,8735.54
+cus_55z77gnh1i77gy,Hannah,Pittman,hannah.pittman26@fenwayparts.biz,(270) 555-0100,1982-11-16,883-54-0000,97409 Christopher Centers Apt. 522,Brittanyview,RI,81342,6011097527451712,10/31,5782.70
+cus_numra2je3nsom8,Dawn,Hale,dawn_hale71@brasswick.co,(386) 555-0191,1983-02-25,000-48-4892,2254 Amber Forest Suite 213,Lake Donald,SC,79477,6011097527451712,02/27,11605.01
+cus_lvx863ts0ptplg,Victoria,Mcknight,victoria.mcknight98@northpine-logistics.com,(328) 555-0125,1965-10-15,320-00-7118,8658 Shah Loop,Cabrerahaven,PA,93325,6011690442254927,12/27,21714.12
+cus_g26tialkh5cyur,Valerie,Riggs,valerie_riggs23@brasswick.co,(223) 555-0189,1973-01-29,028-17-0000,7420 Anderson Island Apt. 528,Jessicaville,MO,63504,370506325436191,04/31,15463.42
+cus_cnfzz61qmho2pm,Gregory,Gonzalez,gregory_gonzalez77@kestrelmail.com,(355) 555-0119,1948-11-10,414-43-0000,4186 Cole Forest Apt. 222,Beckershire,ID,26117,5528985984679999,05/28,17239.48
+cus_yxpk4c1h0nq9j1,Mary,Schneider,mary_schneider62@brasswick.co,(844) 555-0130,1966-06-20,557-73-0000,909 White Avenue,Lake Susan,KY,60862,5509110035225934,02/26,20903.89
+cus_vzg5uarnts31vm,Shelby,Russo,shelby_russo38@orchardline.io,(498) 555-0176,1986-05-18,790-42-0000,4727 David Roads,West Katherinechester,IA,18864,5548901043276656,02/26,15700.82
+cus_yncbztfo15gl2f,Michael,Green,michael.green12@brasswick.co,(222) 555-0115,1996-07-16,897-00-9324,98526 Fitzpatrick Station Apt. 813,Davenportville,VT,51932,5122749339251394,10/27,15428.34
+cus_4ap9ounavw4tfp,Michelle,Weber,michelleweber50@fenwayparts.biz,(276) 555-0128,1996-05-01,666-70-4190,236 Jerry Radial Suite 448,North Peggyview,IA,23396,5361915579752929,07/27,130.29
+cus_r3xh9grox34grv,Scott,Myers,scott_myers71@sablecreek.org,(307) 555-0119,1984-08-06,666-72-0687,2207 Christina Fort,East Charles,MT,53016,4361585478694676,03/27,6072.35
+cus_1nqthpx1db541r,Kelsey,Wilcox,kelsey.wilcox38@kestrelmail.com,(387) 555-0180,1954-02-10,000-27-7293,3868 Vasquez Oval,Lake Karen,MS,16516,5528985984679999,05/31,4484.79
+cus_90448e0tz7fnq0,Jason,Scott,jason_scott82@kestrelmail.com,(633) 555-0130,1990-04-17,857-00-5990,9859 Pennington Stravenue Apt. 978,Port Marciafort,MA,23525,6011587044260699,04/31,9900.30
+cus_zofh22pe7dhtj3,Donna,Collins,donna_collins10@mailfern.net,(769) 555-0107,1954-11-17,666-72-0940,35110 Matthew Pass,Friedmanport,GA,49759,2221806641197430,02/27,9906.84
+cus_oi670prxz9k0o0,Jill,Mcdowell,jill.mcdowell21@kestrelmail.com,(715) 555-0105,1997-05-13,666-54-9671,75667 Nash Groves Suite 580,Douglaschester,ME,10575,5122749339251394,05/29,17264.31
+cus_8t39c0aofkuoj0,Christopher,Elliott,christopher.elliott41@orchardline.io,(337) 555-0160,1963-11-08,794-32-0000,859 Darlene Via,New Michaelfort,MO,53695,372024736472723,09/27,6689.53
+cus_3yao3s39s8w2sv,Andrea,Benjamin,andrea.benjamin22@sablecreek.org,(655) 555-0194,1971-02-07,000-51-5728,755 Lopez Fork,East Jasmineborough,OR,65579,5351102587942661,03/28,13081.46
+cus_f3zsnyv6opw1jw,Angel,Wells,angel.wells54@mailfern.net,(274) 555-0182,2005-07-25,255-00-5257,8699 Lindsey Junction,Port Alexander,WV,26959,4828675963522118,11/26,4066.22
+cus_ilzdgh1inrjbmn,Frank,Wilson,frank.wilson47@orchardline.io,(556) 555-0159,1978-06-27,666-42-6255,7385 Susan Tunnel,Natashatown,HI,72270,5510738686772269,01/29,20281.76
+cus_kf22jwujqluvz8,Austin,Willis,austinwillis19@fenwayparts.biz,(463) 555-0177,1978-07-22,000-52-3478,8532 Ronald Circle,West Brianton,NY,13042,2221267108139870,04/28,20133.52
+cus_d0py5zd8vi85wu,Emily,Lane,emily.lane51@northpine-logistics.com,(450) 555-0148,1985-05-30,103-00-7219,5604 Kristopher Falls Apt. 236,Cobbview,DC,70420,6011658496778986,06/26,22432.57
+cus_8bub3uvom5bxmt,Catherine,Bond,catherine.bond75@northpine-logistics.com,(230) 555-0194,2000-07-27,666-54-3497,7370 Shepherd Lights,Annettemouth,OH,20141,5113443612989429,04/29,15396.67
+cus_az3fbb7gav3yxy,Melanie,Hayden,melaniehayden9@northpine-logistics.com,(795) 555-0124,1983-12-03,871-00-5869,37120 Susan Centers Suite 419,Port Antonio,OH,25463,5132332113250723,04/26,8799.04
+cus_p03uruqm5tz7nd,Anthony,Rosario,anthonyrosario50@orchardline.io,(829) 555-0107,2005-03-26,618-30-0000,651 Denise Falls,Port Stacytown,HI,18827,4141874078878874,01/30,16874.86
+cus_y5gmxgodbsijen,Brian,Nolan,briannolan44@orchardline.io,(284) 555-0192,1967-03-25,715-72-0000,38565 Melinda Vista,North Michellefort,TN,52927,5528985984679999,01/28,6496.19
+cus_6m22g9ewhyafuo,Alicia,Morrison,alicia_morrison71@mailfern.net,(248) 555-0195,1985-03-05,666-27-6442,8223 Evans Pine Apt. 373,North Jamesport,NE,35212,6011658496778986,02/29,218.70
+cus_35zi4cf4do74t6,Kelly,Taylor,kellytaylor91@fenwayparts.biz,(494) 555-0182,1973-07-24,000-12-0190,30022 Fisher Shore Suite 599,East Richard,NC,64186,5394213328964408,12/26,14323.59
+cus_bgwkbnizyxpai3,Anthony,Campbell,anthonycampbell47@sablecreek.org,(643) 555-0127,1987-11-19,666-62-8253,3389 Thomas Cliffs Apt. 874,Cartermouth,MI,51096,5510738686772269,10/28,24666.87
+cus_zze70o1ujvczp1,Stephen,Williams,stephen_williams70@orchardline.io,(811) 555-0111,1974-05-09,666-47-8979,30119 Price Extension,Payneland,IN,14046,342207093823164,03/27,2700.36
+cus_vvwc4njs62j478,Amy,Fuentes,amy_fuentes12@mailfern.net,(497) 555-0142,1978-11-13,165-31-0000,2074 Edward Points,East Jenniferburgh,FL,32178,5361915579752929,12/28,18956.10
+cus_aitfl5bp18lg47,Tina,Burnett,tinaburnett87@sablecreek.org,(544) 555-0190,1984-01-16,061-73-0000,70042 Schultz Manors Apt. 354,East Cynthiabury,KY,09916,6011885616721308,02/26,4248.74
+cus_dbcp6wt0m501nl,Jonathan,Brown,jonathan.brown5@mailfern.net,(526) 555-0113,1980-06-08,000-73-9613,912 Pittman Estates,Port Monicashire,TX,95784,5147128656238242,01/27,4228.76
+cus_99fznmcqcgnal7,Jeff,Small,jeff_small31@sablecreek.org,(337) 555-0115,1970-01-02,558-98-0000,157 Thomas Gardens Apt. 768,West Brooke,IL,22940,5113443612989429,11/31,22361.85
+cus_jv8mfaylsystac,Holly,Moss,holly_moss70@fenwayparts.biz,(238) 555-0141,1970-12-29,402-17-0000,248 Jerry Knoll,Port Deborahborough,MD,76083,2221806641197430,04/27,20505.17
+cus_aafnza62en9dti,Deborah,Sims,deborah.sims82@sablecreek.org,(239) 555-0182,2005-08-12,140-00-9639,32575 Donovan Islands,Hallfort,AR,53418,6011097527451712,12/30,13008.23
+cus_h208q3qivnkotm,Lisa,Espinoza,lisa.espinoza12@sablecreek.org,(395) 555-0158,2005-04-13,242-11-0000,463 Russell Lake Apt. 613,Garciamouth,MN,42676,342207093823164,07/31,64.12
+cus_fjko16wuhx0v4i,Katherine,Brown,katherinebrown46@orchardline.io,(269) 555-0149,1967-07-12,560-00-1236,06324 Richard Glen,North Bettyborough,PR,59791,4828675963522118,09/31,20654.31
+cus_7o6ewbfzime4y6,Michael,Carter,michaelcarter36@northpine-logistics.com,(843) 555-0181,1948-04-30,313-00-1788,6690 Brittany Oval,North Caroline,TX,68449,6011690442254927,02/26,16090.00
+cus_6b6hsmfgwtmgw5,Matthew,Miller,matthewmiller95@northpine-logistics.com,(605) 555-0141,1988-05-13,074-00-8440,04436 Williams Common Apt. 682,Dannytown,MP,67067,5509110035225934,12/31,8874.51
+cus_hm8d6u22dnoim2,Linda,Erickson,lindaerickson1@brasswick.co,(393) 555-0173,1964-07-07,000-16-5973,01409 Cain Viaduct Suite 637,South Christina,TX,64077,5509110035225934,03/31,3953.42
+cus_m9k5nke2yai14m,Amy,Carlson,amy_carlson3@sablecreek.org,(860) 555-0113,1965-07-09,030-00-4858,2213 Davis Valleys,Markbury,OK,92617,5528985984679999,01/26,11235.98
+cus_0j8pwyfg5av0ek,Raymond,Hines,raymond.hines51@brasswick.co,(804) 555-0136,1966-12-02,666-51-0779,098 Vazquez Keys Apt. 023,West Louisville,RI,75045,6011727566773494,08/26,12865.13
+cus_mcub251j963s3c,Brenda,Foley,brendafoley55@fenwayparts.biz,(410) 555-0111,1949-04-08,194-71-0000,532 Amy Plains,Fischerview,SD,98605,370506325436191,09/28,13132.13
+cus_v484727l8h4f59,Patricia,Kennedy,patricia.kennedy12@northpine-logistics.com,(700) 555-0105,1993-08-16,666-49-0416,2979 David Oval Apt. 029,Aprilshire,NC,32943,6011690442254927,12/30,11992.53
+cus_hntteo6ohfg02o,Christopher,Wong,christopher_wong78@mailfern.net,(384) 555-0142,1974-08-15,678-00-2222,8676 Katie Well,Seanland,PW,51625,5351102587942661,01/27,15764.21
+cus_bkaxn716u4nk2y,Amy,Jones,amyjones30@brasswick.co,(634) 555-0197,1963-04-10,000-48-4163,414 Katherine Street,Davidfurt,PA,97379,4141874078878874,01/27,12252.49
+cus_fp6f3zyo1xajpg,Adam,Cisneros,adam_cisneros92@sablecreek.org,(949) 555-0168,1966-09-09,000-69-1252,5903 Autumn Crest Suite 914,Lake Eric,NH,02704,347988397556210,08/30,21428.23
+cus_swg0rpbvcx0tod,Jessica,Beard,jessica.beard39@mailfern.net,(258) 555-0179,1996-01-22,000-87-2480,59484 Austin Mission,South John,LA,11398,6011587044260699,06/30,17438.19
+cus_06ffw23t7g6swc,Peter,Lee,peter.lee61@mailfern.net,(903) 555-0171,1990-07-11,666-24-8927,82631 Andrea Meadow Suite 858,Walkerland,CA,64407,347988397556210,05/26,24118.15
+cus_ek45o0qovk8ujf,Brad,James,brad.james55@northpine-logistics.com,(221) 555-0155,1949-05-20,000-77-8895,9706 White Shore,New Ashley,ND,02698,5350408445624472,03/30,13637.48
+cus_luigv9gx9hlj2j,Sarah,Anthony,sarahanthony76@sablecreek.org,(464) 555-0181,1962-03-26,666-31-5260,67541 Andrew Curve,Harveyside,CA,70267,5344717798594231,06/26,6500.23
+cus_nlael8ov3ud5xq,Charles,Wilson,charles_wilson49@sablecreek.org,(409) 555-0135,1976-06-09,666-06-5764,44095 Laura Bypass,Angelaton,NJ,40445,345991423603892,09/27,771.14
+cus_9z5m9bm69c0shz,Gina,Spencer,ginaspencer75@fenwayparts.biz,(783) 555-0150,1958-10-16,889-00-1750,402 Wilson Brooks,Millerside,AL,21935,5394213328964408,05/31,9398.87
+cus_10x9xanlgfe9oe,Jackson,Gardner,jacksongardner57@kestrelmail.com,(384) 555-0182,2002-10-17,000-25-9965,635 William Isle Apt. 446,Port Sara,MH,06299,2221267108139870,07/27,7254.08
+cus_xnzaddzz5i24zv,Michael,Combs,michaelcombs74@orchardline.io,(774) 555-0101,1990-06-19,403-80-0000,99996 Jennifer Radial,Sharonport,MH,39011,5361915579752929,09/28,7675.46
+cus_87exfgkxfl890q,Karen,Brooks,karen.brooks71@orchardline.io,(325) 555-0150,1984-12-25,675-00-1584,391 Cruz Heights,Castrofurt,RI,61503,5147128656238242,10/29,11486.35
+cus_4j5glg644jfk2u,Omar,Hunter,omar.hunter74@mailfern.net,(769) 555-0191,1965-08-28,614-00-5911,716 Hoover Court,Brettfort,NH,46242,6011587044260699,07/30,3788.65
+cus_pohc7f1vp3g1nw,James,Evans,james_evans64@brasswick.co,(758) 555-0194,1980-02-05,357-40-0000,4068 John Parks,New Tanya,MI,41404,6011658496778986,01/26,6511.87
+cus_q390m41v0w4fcm,Michael,Flores,michaelflores45@orchardline.io,(295) 555-0145,1949-10-06,884-08-0000,1506 Gutierrez Dam Apt. 490,Campbellbury,CT,83818,370506325436191,09/27,17454.79
+cus_62gtmuaae19dg0,Elizabeth,Maldonado,elizabeth.maldonado34@kestrelmail.com,(224) 555-0154,1979-06-21,000-56-3848,388 Amy Overpass Apt. 142,Port Vanessafort,NM,63566,370506325436191,11/26,13618.88
+cus_a7eu650b5rtfzr,Patricia,Moore,patriciamoore62@sablecreek.org,(427) 555-0171,1974-07-27,549-06-0000,7978 Steven Road Suite 308,South Sheri,SD,20622,4361585478694676,02/28,3509.79
+cus_8q8hhgn8h8gy7r,William,Byrd,william.byrd81@orchardline.io,(698) 555-0161,1997-09-20,774-21-0000,80556 Smith Court,New James,MO,96327,6011587044260699,08/28,12424.49
+cus_nton2to68ikol2,Edward,Mendez,edward_mendez70@brasswick.co,(678) 555-0195,1959-05-15,637-00-8649,3430 Martinez Dam,New Elizabeth,WY,92050,6011957967788381,01/30,21335.67
+cus_jds501ys8hn25x,Tara,Mcdaniel,tara_mcdaniel53@sablecreek.org,(358) 555-0165,1953-07-31,224-87-0000,3257 Aaron Canyon Suite 773,Kennethshire,MN,05478,5528985984679999,03/31,13367.54
+cus_yxvekpvzuof4t4,Joel,Boyd,joel_boyd44@orchardline.io,(695) 555-0101,1963-07-13,666-13-3424,51736 Michael Trail Suite 930,Lake Kelly,LA,32711,372024736472723,12/27,6624.16
+cus_ot0xm7w83ahmdo,Matthew,Chase,matthew_chase26@mailfern.net,(389) 555-0152,1960-05-01,666-27-4640,0803 Troy Union,South Sara,NH,86866,5528985984679999,11/29,3062.80
+cus_5z0rykyiu76bcw,Andres,Robles,andres.robles31@kestrelmail.com,(885) 555-0136,1956-03-25,000-90-9419,18410 Harris Shoals,South Stacytown,MH,90413,4323970790586992,07/29,20240.92
+cus_gcafdbyai9zy22,Mark,Foster,mark.foster20@fenwayparts.biz,(575) 555-0180,1984-09-18,498-01-0000,9138 Edward Hills Apt. 857,Lake Peter,FM,58055,6011587044260699,08/29,20268.10
+cus_n5yie10z75ez04,Douglas,Ramirez,douglas.ramirez95@mailfern.net,(503) 555-0152,1991-09-23,666-47-0623,2110 Sandoval Green Apt. 277,South Dennis,ND,61397,343633653852547,09/31,6759.75
+cus_9y6q007dl6uowk,Michele,Flores,micheleflores67@mailfern.net,(298) 555-0142,1949-10-26,666-15-8096,715 Daniel Glens,Shafferfort,HI,78639,372024736472723,12/31,5412.90
+cus_atraoqzbfy8bob,Jason,Johnson,jasonjohnson44@kestrelmail.com,(428) 555-0101,1984-11-13,666-23-4814,361 Moore Prairie,West Dennisstad,CT,42249,6011690442254927,04/28,20036.43
+cus_3iaqpyo17vjku0,Emily,Williams,emily.williams28@orchardline.io,(379) 555-0142,1962-02-25,666-66-0369,336 Conway Brooks Apt. 798,North Lindashire,KS,97528,5158555005923122,08/28,19932.11
+cus_4wku1hjgg7o0fh,Jodi,Navarro,jodi_navarro59@fenwayparts.biz,(875) 555-0102,1965-09-16,666-03-2349,128 Sheri Skyway Suite 865,North Kyle,ME,14323,6011957967788381,02/30,6798.89
+cus_4eji4w813s8zc3,Joshua,Gomez,joshua.gomez98@mailfern.net,(407) 555-0149,1986-08-17,000-13-8034,87204 Jonathan Ridges,Dustinmouth,OH,30628,6011658496778986,09/29,24838.72
+cus_ndiau41vb0v405,Mary,Ramirez,maryramirez43@orchardline.io,(809) 555-0110,1956-01-22,666-90-8600,867 Nguyen Road,Mooreborough,ME,27591,343633653852547,05/26,13526.43
+cus_0td24kmb9yq799,Steven,Adams,steven_adams90@orchardline.io,(852) 555-0192,1948-10-22,155-95-0000,6566 Michael Field,West Haley,MN,13573,343633653852547,08/28,91.26
+cus_sbucf2df0flf4s,Sophia,Johnson,sophiajohnson70@mailfern.net,(458) 555-0118,1954-12-01,099-13-0000,07111 Weaver Fort Apt. 367,Matthewfort,MI,94330,5122749339251394,05/31,2033.91
+cus_qkt4idb5lae2zm,Tyler,Miller,tyler_miller61@fenwayparts.biz,(370) 555-0157,1981-10-21,139-95-0000,0762 David Square,West William,MP,46826,6011658496778986,01/31,92.64
+cus_xjodnv6wfsw0ob,Lisa,Wiggins,lisa_wiggins12@mailfern.net,(876) 555-0165,1993-09-23,200-00-3515,8831 Desiree Canyon Apt. 644,South Sandra,UT,97115,372024736472723,08/29,4415.37
+cus_egh0coi44bgs4w,Troy,Palmer,troy.palmer50@northpine-logistics.com,(395) 555-0181,1961-08-07,788-18-0000,1703 Werner Cliff,Hodgeshaven,MD,11126,343892847035191,06/27,5907.59
+cus_7ueg8jkvsi78qc,Jessica,Knight,jessicaknight1@mailfern.net,(338) 555-0115,1952-06-10,000-14-5219,340 Elizabeth Manor Apt. 677,Joneston,IN,24666,6011097527451712,04/30,9159.31
+cus_hq4tk3uu0veef1,Robin,Graham,robin.graham25@orchardline.io,(713) 555-0138,1967-04-28,799-03-0000,583 Steven Forges,Port Rogerbury,MO,92658,347988397556210,09/31,2612.97
+cus_agy16thhja1iwp,Kirsten,Wagner,kirstenwagner76@mailfern.net,(959) 555-0194,1996-05-09,104-95-0000,171 Thomas Walks,Mitchellmouth,NV,36850,5548901043276656,09/26,3559.94
+cus_mt679joxs7wor3,Amy,Rosario,amy.rosario86@kestrelmail.com,(628) 555-0169,2004-02-14,666-83-5922,1107 Flores Track Apt. 623,Taraberg,VA,64601,5528985984679999,05/29,7580.34
+cus_iflzc5bbgdv2bv,Victor,Graves,victor_graves90@mailfern.net,(970) 555-0185,2001-11-22,400-32-0000,24544 Ana Meadows,Lake Kevintown,ID,18401,343633653852547,01/28,16656.67
+cus_u71t4z3pcmawcl,Ronald,Williams,ronald_williams79@kestrelmail.com,(715) 555-0166,1950-12-14,666-19-7650,96799 Logan Plaza,Heatherfurt,VT,24347,5350408445624472,05/30,3544.92
+cus_b1ai4tpz8d6a2r,Leah,Gross,leah.gross91@kestrelmail.com,(622) 555-0162,1973-10-23,666-59-5325,61704 Nicholas Falls,West Jason,OH,75602,2221267108139870,03/29,18362.69
+cus_qxdok9q8h3ch8q,Patricia,Mays,patricia_mays27@orchardline.io,(424) 555-0134,1981-06-17,000-02-1617,787 Todd Ridges,Port Robert,ME,96417,345991423603892,12/29,8528.63
+cus_plueky5s4z8ofh,Jill,Ford,jill_ford51@kestrelmail.com,(989) 555-0117,1973-01-06,666-50-3120,1587 Reynolds Orchard,Ramirezview,FL,75159,6011885616721308,12/27,9063.23
+cus_89vg4f8xa7hpm0,Paul,Sanchez,paul.sanchez23@northpine-logistics.com,(788) 555-0158,1998-08-23,116-89-0000,4600 Walters Garden,Kevintown,VA,63553,5361915579752929,02/26,6973.39
+cus_oraac730ni91kh,Joseph,Cunningham,joseph.cunningham96@kestrelmail.com,(456) 555-0130,1949-01-09,447-00-8762,4383 Fox Shoals,Port Heatherport,IA,84333,346674207295252,08/28,17907.85
+cus_mojzydws9iflhg,Jessica,Nash,jessicanash11@fenwayparts.biz,(799) 555-0165,1998-04-13,125-49-0000,5873 Kristen Pass Apt. 598,East Michelle,NV,24771,2221267108139870,11/27,21150.26
+cus_pkzfl3q6jfvu2r,Clinton,Marsh,clinton.marsh17@fenwayparts.biz,(914) 555-0127,1951-08-12,325-00-7502,77710 Caleb Mill,Wallacemouth,HI,15607,6011658496778986,07/27,8008.07
+cus_c9wy1t0kf0o9jb,Jeffrey,Harris,jeffreyharris67@brasswick.co,(316) 555-0115,1985-07-20,000-97-0653,121 Wheeler Junctions Suite 090,South Sarahton,PW,03029,372024736472723,11/31,20261.83
+cus_5jina0w8461pw0,William,Newton,william_newton80@brasswick.co,(621) 555-0171,1992-04-12,666-95-8112,6328 Dominique Park Apt. 379,Port Andrewfort,GU,90501,5158555005923122,09/27,11815.22
+cus_oxogw4pb78koog,Maria,Davies,maria_davies2@brasswick.co,(672) 555-0108,1971-02-04,866-00-3535,80757 Orozco Park Apt. 972,New Michele,FM,45441,6011958351579179,12/30,14176.34
+cus_4cx9h89aiztqwv,Stephanie,Sullivan,stephanie.sullivan82@orchardline.io,(714) 555-0125,1951-03-31,000-04-9035,9660 Wallace Isle,South Stephen,NJ,22103,370506325436191,04/29,20050.64
+cus_yf3t49e31byouo,Shawn,Mcgee,shawn_mcgee58@orchardline.io,(273) 555-0113,1979-12-11,666-79-0920,53954 Curtis River,Jeremyburgh,MD,62001,4361585478694676,06/29,65.71
+cus_z15vrn8ovcvofr,Susan,Thompson,susan_thompson2@kestrelmail.com,(864) 555-0140,1972-10-08,000-26-9069,632 Fernandez Mall,West Charles,MO,76173,5548901043276656,05/27,1738.52
+cus_6j36dmhk6d6h2d,Sonia,Phelps,sonia_phelps67@kestrelmail.com,(437) 555-0150,2000-07-19,000-65-9215,0452 Daniel Skyway Apt. 361,Clarkfurt,MA,40625,6011590318576681,02/29,1783.26
+cus_l71nur2w0ha1af,Kim,Jimenez,kim_jimenez19@mailfern.net,(587) 555-0136,2001-05-22,553-81-0000,701 Justin Forest Apt. 134,Port Derek,FM,25393,5509110035225934,09/29,23945.49
+cus_qqbracg8a5cggx,Joshua,Burgess,joshuaburgess46@mailfern.net,(966) 555-0111,1957-04-15,123-87-0000,7645 Buchanan Course,South Sandra,MO,18460,4323970790586992,12/28,8041.75
+cus_9p1n6ldevu4dze,Tammy,Johnson,tammy.johnson56@brasswick.co,(401) 555-0135,1993-05-10,561-19-0000,44261 Douglas Brooks Apt. 346,Barberborough,NV,06104,2221267108139870,12/28,23269.07
+cus_5406hpx0bk5mf1,Darrell,Fields,darrellfields75@northpine-logistics.com,(450) 555-0196,1991-08-11,179-00-5714,4033 Kristen Manor,Kingburgh,WA,33137,6011690442254927,02/30,9650.21
+cus_dwakg90n4jaiub,Robert,Mcdaniel,robert.mcdaniel83@mailfern.net,(456) 555-0101,1992-10-30,202-18-0000,90899 Jason Villages,South Debra,RI,15861,6011587044260699,10/26,20829.18
+cus_z7r5mfmc0ew1l3,Vanessa,Navarro,vanessa.navarro17@kestrelmail.com,(602) 555-0183,1954-07-08,509-00-9309,99638 Lyons Rapids Apt. 399,Troyburgh,MA,16043,6011727566773494,12/30,8097.88
+cus_v0iso5tf5e65ix,Jorge,Bryant,jorge_bryant52@sablecreek.org,(387) 555-0193,1988-03-30,000-28-9377,938 Katherine Heights,Lisastad,MN,15020,5589737341293179,07/26,11714.22
+cus_4rzztc01xahnro,Ryan,Guzman,ryan_guzman75@brasswick.co,(585) 555-0175,1959-04-12,666-24-5296,8427 Manuel Fords,North James,MI,42395,6011727566773494,09/30,22324.18
+cus_asnjwvbpcbg8pt,Jason,Miller,jasonmiller90@northpine-logistics.com,(841) 555-0156,1997-05-05,743-97-0000,6924 Mikayla Hills Suite 835,Jonesfort,AZ,54826,346674207295252,10/27,21321.67
+cus_7ynefeiviwipn3,Michelle,Lewis,michelle.lewis40@sablecreek.org,(954) 555-0139,1948-02-07,000-18-7092,8021 Andrew Underpass Apt. 844,Patrickburgh,MA,57579,345991423603892,02/31,8786.49
+cus_x7htatv2e16lb6,Heather,Hill,heatherhill63@orchardline.io,(643) 555-0161,1974-10-09,727-00-4589,75845 Salazar Crest,West Michael,AS,59103,343633653852547,10/29,8257.04
+cus_cvco4buzpc0sfz,Laurie,White,lauriewhite1@brasswick.co,(511) 555-0138,2001-03-30,000-96-0171,6045 Amber Corner Apt. 087,Coleland,WA,28488,6011690442254927,11/28,6020.07
+cus_sx8ia4lqxujkog,Holly,Norman,holly_norman29@sablecreek.org,(939) 555-0101,2000-05-08,666-62-4322,848 Ross Squares,East Benjamin,VI,87426,2221806641197430,05/26,19847.20
+cus_wzeykt0qygfisy,Jeanette,Smith,jeanette_smith40@brasswick.co,(770) 555-0130,1957-08-27,823-68-0000,29273 Lisa Valleys Apt. 878,Port Robertburgh,IL,37241,6011727566773494,02/31,7816.43
+cus_2vgplnrw5r5nb0,Lisa,Kim,lisa.kim82@sablecreek.org,(690) 555-0117,1972-06-20,890-00-7778,90873 Stephanie Highway Apt. 777,Port Johnborough,AS,87110,6011658496778986,09/29,5959.88
+cus_uaaljlnlpqalfj,Kelly,Garcia,kelly_garcia66@northpine-logistics.com,(930) 555-0146,1988-04-23,666-67-2063,1616 Ronald Gateway Suite 971,New Nathaniel,TN,85944,5351102587942661,08/27,2388.66
+cus_nltxctyv4z0vuo,Jessica,Fernandez,jessica.fernandez9@sablecreek.org,(391) 555-0106,1997-12-23,858-59-0000,515 Alexis Isle Suite 292,Port Natasha,PW,43529,343892847035191,11/26,17283.85
+cus_7eti3e0tpo3l16,James,Stewart,james.stewart9@orchardline.io,(626) 555-0156,1953-04-12,000-58-2986,88959 Mark Burgs Suite 783,Maxwellview,PR,43983,6011957967788381,03/27,23768.09
+cus_yysb6lhtybji9j,Shawna,Jenkins,shawnajenkins37@sablecreek.org,(277) 555-0121,1975-12-16,081-00-9734,929 Amanda Trafficway Suite 218,Nathanview,WI,61941,372024736472723,01/30,781.95
+cus_ykrzwfettxro0d,Anthony,Martinez,anthony.martinez50@orchardline.io,(828) 555-0105,1949-10-04,020-66-0000,41070 Holt Brooks Suite 226,South Emilychester,NY,04752,4323970790586992,10/31,12176.43
+cus_847c3waberb307,Chris,Hardin,chrishardin50@sablecreek.org,(855) 555-0191,1985-04-18,666-27-2453,232 Nelson Springs,Taylormouth,VI,37945,6011727566773494,08/26,5221.26
+cus_fulj725h6mlu8g,Deanna,Crawford,deanna_crawford86@fenwayparts.biz,(789) 555-0106,1962-11-03,788-03-0000,02910 Barbara Cliff Apt. 332,South Paulchester,PA,40919,5351102587942661,11/29,1882.17
+cus_4esdf07bsn6wts,Amber,Roberts,amber.roberts82@sablecreek.org,(718) 555-0105,1984-08-13,469-00-7235,208 Richardson Views Suite 020,Adrienneburgh,MH,30083,5510738686772269,10/26,14208.33
+cus_hwu0e2g83o27eo,Kenneth,Thompson,kenneth_thompson24@kestrelmail.com,(335) 555-0174,1987-04-08,880-98-0000,48029 Chang Extension,Parksbury,MD,05073,5147128656238242,01/27,10531.35
+cus_s04f8kor3g760r,David,Watts,david_watts52@northpine-logistics.com,(583) 555-0156,1992-03-31,088-43-0000,6424 Michelle Meadow Suite 881,East Russell,MI,48374,5548901043276656,09/29,24476.91
+cus_eg5rm86e1sow2w,Michelle,Jacobson,michelle_jacobson90@sablecreek.org,(561) 555-0170,1980-03-15,865-00-0427,83177 Dan Stravenue,Gonzaleshaven,PR,12780,5158555005923122,10/31,8260.77
+cus_mmvpsoq3myxy4e,Karen,Price,karen_price84@kestrelmail.com,(459) 555-0129,1952-05-10,666-42-7688,634 Deanna Trace Apt. 865,Michelleborough,CA,85457,4361585478694676,02/29,2871.15
+cus_ad7sfwnkumdzm0,William,Hensley,williamhensley53@sablecreek.org,(400) 555-0190,1950-11-15,000-23-8028,01468 Caroline Lane Apt. 055,Anahaven,WY,82163,370506325436191,04/28,1870.67
+cus_3291gsoin68o7h,Regina,Davis,regina_davis74@orchardline.io,(687) 555-0151,2000-02-24,000-50-5447,813 Meyer Shores Suite 749,Andrewport,IA,04833,5509110035225934,06/31,20475.94
+cus_y7zr0h3tktog6x,Connor,Torres,connortorres5@northpine-logistics.com,(305) 555-0185,1958-10-28,000-31-6766,7123 Parker Extension Apt. 190,Ingramfort,AS,66509,6011097527451712,07/27,23399.89
+cus_1o7its1x1y9xi4,Robert,Lopez,robert_lopez40@fenwayparts.biz,(711) 555-0117,1988-04-26,000-51-7780,8960 Kimberly Ways,West Kathryn,AZ,54375,5589737341293179,04/28,2297.67
+cus_5m8mfr7rgcl2df,Molly,Conley,mollyconley8@northpine-logistics.com,(891) 555-0127,1999-11-04,666-24-2217,3092 Valdez View Apt. 627,Changbury,ID,65142,5509110035225934,03/31,1790.64
+cus_o9nzcoywumgtdt,Nicholas,Bennett,nicholas.bennett85@kestrelmail.com,(224) 555-0155,1985-07-29,506-00-4889,4007 Giles Gardens Suite 691,Kristenbury,IN,18673,342207093823164,03/26,4123.85
+cus_5bbb120mf21n8q,Debbie,Chaney,debbie_chaney18@mailfern.net,(240) 555-0117,1952-12-17,000-74-4549,89179 Davila Island Suite 350,Robertfort,MN,39382,6011690442254927,05/27,22580.82
+cus_rlpaqvdxr5r9e5,Virginia,Holt,virginia_holt13@kestrelmail.com,(956) 555-0136,1955-04-04,666-03-4060,992 Colin Landing Apt. 798,Lake Alexandraside,AZ,69489,6011690442254927,07/29,18160.70
+cus_helx2lsuwoautf,Katherine,Shepherd,katherineshepherd78@sablecreek.org,(399) 555-0157,1949-06-09,666-15-3001,878 Newton Trace,Lake Haleyside,MP,01425,346674207295252,05/26,6006.84
+cus_udyxu6r6r3c2qs,Michael,Yang,michaelyang99@sablecreek.org,(377) 555-0119,1999-07-09,666-50-4122,36674 Timothy Rue,Port Marie,IL,67816,5158555005923122,07/27,17195.74
+cus_a47q23m3y3yzff,Jessica,Jackson,jessica_jackson83@brasswick.co,(425) 555-0180,2000-10-09,666-08-8439,96967 Jones Club Apt. 426,Grahambury,TN,29806,4828675963522118,05/27,11344.31
+cus_suwle7okayfv5r,Jennifer,Moore,jennifer.moore79@fenwayparts.biz,(321) 555-0194,1978-11-10,666-15-5877,1426 Sanchez Loop Apt. 392,Walshfurt,VT,39781,347988397556210,10/29,5533.16
+cus_b2hzuuj9dsu1ek,Alicia,Rodriguez,aliciarodriguez95@sablecreek.org,(508) 555-0189,1990-02-05,666-78-2172,21100 Brenda Well Suite 020,Lawrencebury,NE,64600,2221806641197430,12/30,20438.62
+cus_b1di89gsdmk995,Julie,Greene,julie_greene64@brasswick.co,(943) 555-0123,1962-06-30,349-16-0000,02665 Williams Keys Apt. 188,South Rachelland,DE,76604,2221806641197430,12/29,5663.53
+cus_hvtoc74b5624cn,Adam,Lee,adamlee31@kestrelmail.com,(450) 555-0196,1993-05-08,557-00-5688,48959 Melissa Turnpike Suite 290,Gregoryberg,WI,48448,2221418697783997,06/26,10880.76
+cus_gog83yeovwoxuo,Steven,Phillips,stevenphillips25@brasswick.co,(609) 555-0127,2001-01-01,497-00-8791,120 Kimberly Centers Suite 019,Greenburgh,WV,45565,343633653852547,08/26,8058.66
+cus_jfaev59sbc1u59,Thomas,Barrera,thomas.barrera87@brasswick.co,(283) 555-0124,1973-06-07,666-46-5237,6788 Johnson Via,East Joycetown,DC,12312,6011590318576681,02/31,21310.88
+cus_ayh9liu7ddjzvt,Sierra,Burgess,sierra_burgess39@orchardline.io,(933) 555-0175,1990-11-02,000-33-2322,957 Brittany Mountain Apt. 579,North Richard,FL,78339,5394213328964408,05/30,19879.58
+cus_8u4hw5o6lowe44,Tyler,Montgomery,tyler.montgomery48@sablecreek.org,(639) 555-0108,1988-03-22,483-61-0000,371 Romero Well,Smallbury,NM,32651,372024736472723,04/30,120.29
+cus_8nqvgw12a1wtg5,Joe,Carlson,joecarlson53@mailfern.net,(723) 555-0193,1950-02-10,000-02-2761,12248 Olson Mission Suite 720,East Sarahshire,WA,25373,5344717798594231,04/26,13098.32
+cus_cfe1h3tuf6dwrx,William,Schmidt,williamschmidt72@brasswick.co,(739) 555-0137,2001-10-03,666-33-6286,8873 Taylor Extensions,Fisherview,HI,56020,346674207295252,07/31,14437.06
+cus_zrtfspxpkr5qbq,Brendan,Hall,brendan_hall60@mailfern.net,(204) 555-0108,1983-10-24,507-00-8999,021 Phillips Harbors Suite 519,Ellisonport,ME,89689,346674207295252,10/29,15337.06
+cus_n1kuvlvxu54fwc,Jennifer,James,jennifer.james70@sablecreek.org,(387) 555-0136,1993-06-12,666-47-7326,56446 Scott Forges,North Kristentown,NC,98183,4361585478694676,12/31,23204.66
+cus_0le5vdg6ear7i3,Kimberly,Carroll,kimberly_carroll54@northpine-logistics.com,(478) 555-0145,2003-06-17,000-70-2102,9409 Jones Turnpike,New Danielview,IL,90476,2221806641197430,11/31,17144.02
+cus_ac5ev46akhj7ru,Stephanie,Rodriguez,stephanie.rodriguez71@orchardline.io,(688) 555-0157,1987-12-31,828-11-0000,711 Maureen Brooks,Timothyville,DE,38319,5122749339251394,12/30,6047.55
+cus_7jsm7ctk1hsj6q,Cassandra,Cummings,cassandracummings36@kestrelmail.com,(681) 555-0151,1979-02-04,666-91-2391,1737 Reynolds Road Apt. 971,Scottville,LA,22105,6011587044260699,11/31,11056.83
+cus_glyhnrp1avv64f,Leslie,Nelson,leslienelson22@orchardline.io,(325) 555-0117,1963-11-18,666-17-7928,498 Dalton Knoll,Lake Vincentchester,WY,71835,5132332113250723,12/31,3652.15
+cus_48h2xdmlee97gb,Samantha,Cervantes,samanthacervantes57@kestrelmail.com,(308) 555-0197,2000-07-01,666-86-2902,897 Nicole Walks Suite 235,New Sandra,NV,28969,5509110035225934,05/29,12772.35
+cus_b2lh05yr9fbpzx,Sarah,Padilla,sarah.padilla68@orchardline.io,(253) 555-0176,1958-07-08,846-05-0000,3832 Harris Port,Johnbury,RI,71561,4828675963522118,12/30,24027.80
+cus_md2i7vzudt6r1f,Melinda,Short,melindashort38@fenwayparts.biz,(327) 555-0160,1980-04-19,000-57-7320,56563 Moore Points,West Joseph,OR,25849,5158555005923122,11/27,20136.59
+cus_kwqxciuxvsou6p,Steven,Sanders,steven_sanders57@northpine-logistics.com,(353) 555-0189,1949-03-01,797-00-7255,860 Bradford Radial,Jonesberg,OR,65168,5361915579752929,12/29,2458.38
+cus_8ob9inq1eiy7oc,Jacqueline,Aguirre,jacqueline.aguirre55@brasswick.co,(600) 555-0187,1951-09-23,000-80-7501,628 Amber Plains Apt. 876,Robertside,TN,41034,347988397556210,03/30,9371.79
+cus_ucdwoaryjmbdgn,Douglas,Maxwell,douglasmaxwell84@sablecreek.org,(661) 555-0169,1993-09-03,884-00-5726,000 Laurie Bridge,Williamview,VT,58964,5589737341293179,11/31,8217.63
+cus_qmtgobiupzeonn,Stephanie,Roberts,stephanie.roberts35@mailfern.net,(948) 555-0174,1955-01-05,666-17-9541,5469 White Villages,Lake Spencer,DC,52611,6011957967788381,06/27,2106.28
+cus_fkwyqogwj5jgob,Katherine,Thompson,katherinethompson12@orchardline.io,(833) 555-0133,1975-01-03,150-00-9022,2430 Holly Via,Lake Jimmyside,PA,70708,2221806641197430,01/28,6118.56
+cus_krp8oh8n942rw0,Stephanie,Orozco,stephanie_orozco59@kestrelmail.com,(442) 555-0158,1992-08-24,798-00-4428,3245 Amber Courts,Davidfurt,MP,80481,370506325436191,06/29,10555.07
+cus_ou35nvlf8cm1pn,Brian,Brown,brian_brown91@fenwayparts.biz,(800) 555-0122,1961-10-06,666-14-8715,051 Powell Union,South Aaron,GU,83162,5122749339251394,03/26,13196.30
+cus_3pkyjckc1zywd6,Steven,Hall,steven_hall48@fenwayparts.biz,(870) 555-0133,1961-09-27,000-61-0490,9040 Caitlin Via Apt. 987,Jameschester,SD,22564,372024736472723,01/28,1994.35
+cus_froqj6swvsf6z7,Kelsey,Johnson,kelsey_johnson16@northpine-logistics.com,(662) 555-0100,1984-11-29,000-89-6593,490 Martin Lane,New Williamfurt,SD,57917,346674207295252,03/27,16492.75
+cus_adfvt19fol5vgi,John,Parker,john_parker70@northpine-logistics.com,(615) 555-0186,1970-09-18,000-53-8421,8682 Sharp Manor,Ianland,ID,87726,343892847035191,10/31,16126.64
+cus_mmiaut5umb8k74,Katherine,Francis,katherinefrancis66@brasswick.co,(780) 555-0117,2000-06-29,253-00-7967,3464 Brenda Lodge,Lake Anthonytown,HI,41513,5113443612989429,08/31,15769.37
+cus_cmf00dy0sk884z,Brian,Sherman,brian_sherman83@kestrelmail.com,(709) 555-0129,1982-02-12,666-87-4523,80077 Weber Inlet,Hoffmanberg,UT,36678,6011587044260699,03/30,21233.52
+cus_aklrwgjh6v2yeq,Aaron,Wilson,aaron.wilson6@northpine-logistics.com,(792) 555-0108,1974-04-09,666-19-3688,93738 Andrea Estates,East Steven,MH,32131,5350408445624472,02/29,9745.67
+cus_jxpaq99fwkx1do,Steven,Long,stevenlong54@kestrelmail.com,(516) 555-0169,1956-07-28,766-37-0000,21587 Henry Island Suite 108,Marquezview,GU,18568,343633653852547,01/30,7249.77
+cus_fd0p4n5ut1o0jp,Vanessa,Manning,vanessa_manning1@brasswick.co,(258) 555-0142,1953-07-03,666-24-2779,49771 Lance Circle Suite 514,Andreaburgh,IA,94572,5394213328964408,03/27,16244.13
+cus_f02afap3ft47qu,Hunter,Thomas,hunterthomas2@northpine-logistics.com,(513) 555-0164,1983-01-27,055-00-9752,6223 Joshua Plains Suite 509,Palmerville,MI,91820,5394213328964408,03/29,17173.43
+cus_mecrx8eggoqjo9,Brittany,Armstrong,brittany.armstrong42@fenwayparts.biz,(236) 555-0116,1963-07-26,739-00-6008,828 Karen Gateway,North Kelly,GU,27171,5122749339251394,07/28,3255.54
+cus_n1n6z89mli9qsp,Daniel,Hubbard,daniel.hubbard55@mailfern.net,(727) 555-0166,1973-09-08,666-97-2185,956 Patricia Stravenue,North Maryport,WY,77765,2221267108139870,01/28,9156.47
+cus_y6bas7ov64k6t0,Marcus,Walker,marcus.walker91@kestrelmail.com,(835) 555-0103,1970-02-09,000-68-3390,289 Stewart Island,Stevenberg,MT,54915,342207093823164,12/29,17180.47
+cus_d7v9oh5byxkvia,Michele,Medina,michele.medina98@sablecreek.org,(623) 555-0156,1996-09-01,410-65-0000,845 Lin Hollow Suite 171,Chadville,SD,10984,372024736472723,02/26,18147.84
+cus_msvbcyia1yhczl,Richard,Johnson,richard_johnson69@orchardline.io,(396) 555-0196,2002-12-22,000-11-9971,9522 Noble Manors Suite 670,Ericberg,GU,49582,5351102587942661,07/31,8211.39
+cus_d31o9eqtsquccs,Nancy,Hall,nancyhall25@northpine-logistics.com,(864) 555-0164,1995-09-10,000-77-0836,268 Susan Corners,Hickmanton,VT,32650,5394213328964408,02/31,891.18
+cus_qfyecgvncyw55t,Carla,Daniels,carladaniels40@sablecreek.org,(599) 555-0167,1949-02-08,000-08-9838,560 Philip Cliffs Apt. 108,Port Martin,OR,76865,5122749339251394,10/27,1334.14
+cus_mng7rz6283te6h,Sherry,Olsen,sherry_olsen35@kestrelmail.com,(500) 555-0167,1955-01-16,805-00-1464,79481 David Track,Goodshire,AS,29452,345991423603892,11/30,22940.75
+cus_pbr3ygu0mv4ww8,Alexandra,Davis,alexandra.davis94@brasswick.co,(508) 555-0166,1959-12-15,603-86-0000,0492 Philip Unions Suite 431,North Matthewburgh,MO,06771,5113443612989429,10/28,619.14
+cus_vi8falyxka373y,Betty,Thomas,betty_thomas31@northpine-logistics.com,(301) 555-0151,1971-12-13,313-25-0000,82168 Michelle Gardens,Velezton,KY,30710,5510738686772269,02/27,21886.64
+cus_b4a0rv092il9x8,William,Sanchez,williamsanchez58@mailfern.net,(374) 555-0124,1979-04-16,000-13-9719,102 Katherine Run,Port Dylan,WV,43193,5548901043276656,12/31,12241.13
+cus_r4fufqvzn4wxke,Andrea,Fuller,andreafuller54@northpine-logistics.com,(390) 555-0100,1980-11-14,714-00-0593,63578 Blanchard Squares Suite 487,Victoriaton,DE,52577,6011097527451712,10/31,9713.31
+cus_7byq461zna7gp7,April,Hutchinson,april.hutchinson28@fenwayparts.biz,(736) 555-0117,1978-11-13,327-98-0000,94297 Torres Port,Lake Timothy,NH,10844,5351102587942661,10/28,23823.25
+cus_xm4vsirxcl66mh,Pamela,Wiggins,pamelawiggins25@northpine-logistics.com,(818) 555-0116,2003-05-25,666-84-5012,51598 Cameron Pike Suite 095,New Christinaborough,RI,56902,2221267108139870,03/29,10107.77
+cus_afj4j7ic8zatri,Hector,Gonzalez,hector.gonzalez30@brasswick.co,(706) 555-0148,1959-02-09,790-49-0000,29408 William Oval,Michaelberg,FL,64873,5510738686772269,05/26,1432.89
+cus_yqe31iay99dwef,Anthony,Salinas,anthony_salinas66@mailfern.net,(308) 555-0131,1984-03-28,000-53-9529,48302 Pittman Rapid Apt. 872,South Williamfurt,AL,32687,6011885616721308,09/31,15789.90
+cus_2hbgq5mtjyhgnm,Katherine,Snyder,katherine.snyder18@sablecreek.org,(662) 555-0189,1995-03-02,666-30-5830,62256 Anthony Valley,East Julia,CO,90883,6011097527451712,10/26,16721.16
+cus_t82cxiyfzgigzn,Adam,Williams,adamwilliams39@fenwayparts.biz,(521) 555-0195,1955-06-25,000-28-5130,79317 Jeremy Ford Apt. 807,Laurenshire,GU,63233,6011658496778986,07/29,9016.14
+cus_9fapt4qz572wow,Joseph,Thompson,joseph.thompson89@fenwayparts.biz,(330) 555-0114,1987-07-19,000-98-2054,470 Kendra Passage Suite 465,Michaelborough,LA,67262,5589737341293179,06/27,11383.68
+cus_20bjbrtfuj3p6a,Jonathan,Sanders,jonathansanders78@northpine-logistics.com,(867) 555-0166,1989-07-15,666-72-0627,23306 Bailey Isle,Keithborough,KY,57062,5528985984679999,08/27,16900.04
+cus_ui4i0rt2gt71va,Patty,Torres,patty_torres70@mailfern.net,(961) 555-0147,1990-02-03,000-03-6046,37980 Amanda Shoal,West Tylerhaven,UT,49461,6011885616721308,07/31,16374.51
+cus_ynkbyidsu7oasd,Kevin,Robinson,kevin.robinson17@northpine-logistics.com,(440) 555-0148,1976-02-04,000-63-4661,5354 King Roads,Lorimouth,AK,84608,342207093823164,03/31,18972.04
+cus_9avbrvv8pfmhxv,Thomas,Bullock,thomasbullock30@fenwayparts.biz,(451) 555-0127,1987-06-09,666-94-2506,88295 Wesley Dam Suite 705,Scottberg,KY,38939,5350408445624472,03/29,24737.55
+cus_nds6ziczza2axz,Brandon,Gray,brandon.gray78@orchardline.io,(789) 555-0149,1978-10-11,459-38-0000,367 Young Ports,Holtfort,TN,10210,343892847035191,04/28,23943.34
+cus_fwi6jmqb5c7kra,Patrick,Clark,patrick.clark51@orchardline.io,(647) 555-0131,2000-03-12,678-00-2545,702 Moreno Crest Apt. 769,New Ronaldton,HI,65590,5351102587942661,03/28,11906.84
+cus_0pggb3ysoukczy,Paige,Smith,paige_smith23@orchardline.io,(591) 555-0131,1969-07-11,666-53-2400,299 Ashley Square Suite 342,West Bryan,MD,97294,4323970790586992,03/29,15952.92
+cus_tfpps0nftaeqr9,John,Rose,john_rose91@mailfern.net,(738) 555-0194,1975-11-24,115-98-0000,407 Morgan Stream,West Michellebury,SD,08541,343892847035191,03/26,3071.60
+cus_45gsp2w5rtvuva,Patrick,Morrison,patrick.morrison86@kestrelmail.com,(421) 555-0175,1958-10-03,000-90-7016,21237 George Brook,North Taramouth,GU,28669,5350408445624472,01/29,14754.22
+cus_37mdxi666msh7b,Matthew,Taylor,matthew.taylor55@orchardline.io,(964) 555-0176,1949-05-17,795-00-2975,9601 Wise River Apt. 786,Haasmouth,OH,94922,343892847035191,01/27,16986.33
+cus_8eds0cyfls0azr,Joshua,Becker,joshua_becker42@kestrelmail.com,(973) 555-0184,1970-08-20,450-00-5439,90295 Jenkins Trail Apt. 279,West Julie,NM,06820,5528985984679999,02/30,16225.87
+cus_ietd907my8lrmz,Robert,Miles,robertmiles69@northpine-logistics.com,(681) 555-0111,1991-01-24,666-75-0061,660 Contreras Cliffs,Walkerfurt,KS,32041,5351102587942661,04/30,11123.20
+cus_ue01a9da30wlbl,Joseph,Underwood,joseph_underwood65@sablecreek.org,(960) 555-0179,1963-01-08,000-75-9894,38875 Karen Turnpike Suite 807,Jillchester,RI,59724,4141874078878874,05/27,15511.52
+cus_yr8zcjg21eu7pk,Michelle,Williams,michellewilliams35@brasswick.co,(815) 555-0119,1986-03-02,799-00-7554,60381 Brian Park,Yangborough,NH,24319,6011957967788381,10/31,16730.70
+cus_q7fzn153svb3dc,Philip,Tran,philiptran15@brasswick.co,(240) 555-0107,1997-06-02,798-00-0921,5318 Bryan Oval,Benjaminmouth,NJ,67578,5528985984679999,02/30,18957.72
+cus_tcbbjygroue6sp,Eric,Berry,eric_berry34@sablecreek.org,(897) 555-0123,1951-05-21,666-45-7713,8673 Rodriguez Creek,New Kristinmouth,CO,47618,345991423603892,04/29,9502.24
+cus_d9724ajpo0wdy6,John,Montgomery,johnmontgomery70@mailfern.net,(231) 555-0187,1976-05-07,666-09-2270,9606 Hood Junctions Suite 776,Sherylberg,AL,23507,5132332113250723,03/26,23636.33
+cus_n5vjukvmxbmrc3,Benjamin,Barrera,benjaminbarrera95@orchardline.io,(555) 555-0175,1950-09-16,000-47-7743,8944 West Centers,Port Madisonview,ID,80617,6011590318576681,08/27,8893.32
+cus_25c2y7ro7vnjew,Timothy,Lopez,timothylopez25@northpine-logistics.com,(617) 555-0124,2005-09-05,666-77-8146,155 Wu Parkways Apt. 863,New Maria,MH,38325,4323970790586992,11/31,8630.18
+cus_l6llx89zvyq6tk,Chad,Brown,chadbrown32@orchardline.io,(305) 555-0132,2003-09-18,666-85-8075,32337 Mitchell Islands Suite 846,South Gabrielleborough,IA,20870,5510738686772269,04/27,13690.50
+cus_g5f0a27aucw548,Travis,Leach,travis_leach5@fenwayparts.biz,(972) 555-0177,1964-08-20,666-10-1958,1341 Knight Shores Suite 308,Lake Laura,NH,82060,4361585478694676,05/30,10694.56
+cus_iefg1xh32civrs,Cynthia,Gonzalez,cynthia.gonzalez58@mailfern.net,(680) 555-0117,1995-04-27,000-90-9204,6835 Mark Street Apt. 112,Lake Hollymouth,AS,38571,4361585478694676,07/30,18645.23
+cus_4gxtvlzxovih1n,James,Washington,jameswashington71@kestrelmail.com,(986) 555-0186,1957-01-26,159-45-0000,2226 Baker Shoal,Stokeston,DE,23643,5158555005923122,08/27,10773.79
+cus_9dyoczc6d5mcgs,Phillip,Peterson,phillip_peterson54@mailfern.net,(390) 555-0154,1962-04-03,052-04-0000,8781 Keith Branch,Lake Daniel,NH,67520,6011690442254927,09/26,24773.93
+cus_7ixupvmrybzrwe,Jay,Velasquez,jay.velasquez90@orchardline.io,(503) 555-0122,1958-01-13,285-00-7410,800 Candice Ford Apt. 104,Lake Tammytown,MT,45633,6011958351579179,10/29,22981.41
+cus_qtcuzj6wk3cvoj,Paula,Gibson,paula_gibson40@sablecreek.org,(933) 555-0181,1995-12-23,666-17-6986,1433 Hayley Lakes Suite 636,Gonzalezbury,GU,79685,6011587044260699,06/31,24657.64
+cus_mnrhpoqfnxd161,Marie,Tran,marie_tran33@mailfern.net,(848) 555-0199,1991-09-09,824-54-0000,49928 Janice Inlet,Gomezchester,CO,13538,4141874078878874,04/26,2044.71
+cus_mnwzf2g66u1p10,Sophia,Rodriguez,sophia.rodriguez68@fenwayparts.biz,(964) 555-0199,1976-11-04,583-82-0000,2924 Brittney Mountain Suite 961,North Michelle,TX,31355,2221806641197430,05/26,15211.56
+cus_onm0ywgp44f67h,Eric,Martinez,ericmartinez92@mailfern.net,(271) 555-0115,2000-02-14,666-14-4541,906 Daniel Manor Suite 892,West Steven,HI,85850,6011690442254927,02/26,17289.30
+cus_4d0l0vyakpnamn,Brenda,Robinson,brenda.robinson96@orchardline.io,(287) 555-0114,1990-11-18,068-03-0000,666 Matthew Road Suite 655,North Heather,MT,79291,5589737341293179,02/28,15135.57
+cus_uwjyl3yieeaohg,Tonya,Krause,tonyakrause56@kestrelmail.com,(576) 555-0164,1957-09-02,645-00-5213,184 Carl Union Suite 951,New Kellyport,OH,85368,6011958351579179,08/27,17770.15
+cus_k9bu6a8e874d82,Rhonda,Miller,rhonda_miller64@orchardline.io,(838) 555-0129,1971-06-29,000-73-7397,4954 Nunez Crescent,South Sara,NV,04967,2221418697783997,08/31,23303.40
+cus_zaqi44n9fwbokt,William,James,william_james22@mailfern.net,(931) 555-0134,1996-07-17,666-36-7159,9900 Jennifer Squares Suite 766,Port Christopherland,MD,86530,6011097527451712,05/31,15614.88
+cus_j7r6j6w97pt3e6,James,Sullivan,jamessullivan65@brasswick.co,(307) 555-0145,1991-08-25,117-93-0000,1017 Moore Plaza,South Brooketown,MD,72424,5351102587942661,05/27,22669.07
+cus_glixgq8a04en2n,Nicole,Christensen,nicole_christensen91@kestrelmail.com,(827) 555-0160,1991-08-04,551-00-3267,014 Taylor Glen Suite 600,Fishershire,FL,94921,5350408445624472,11/27,18855.83
+cus_50y458p6ax6blr,Kevin,Watkins,kevin.watkins73@sablecreek.org,(653) 555-0127,1999-08-05,666-91-5667,14314 Daniel Island Suite 277,Erinmouth,GA,22786,5361915579752929,08/27,13653.16
+cus_ct47ksygoc544p,Michael,Nguyen,michaelnguyen22@sablecreek.org,(663) 555-0125,1981-06-20,521-00-8767,25011 Potts Mountains Suite 524,Toddmouth,KS,21167,5158555005923122,04/30,13572.00
+cus_fsnnrogzune79x,Richard,Robinson,richardrobinson72@kestrelmail.com,(915) 555-0111,1981-11-02,074-00-6845,26917 John Crest,Port Cynthia,ID,24086,2221267108139870,04/28,3924.11
+cus_3m7c4zflbo8a5j,Jason,Dunn,jasondunn83@brasswick.co,(553) 555-0133,1979-05-17,000-25-7600,264 Zavala Fort Suite 900,East Melissamouth,MN,07186,372024736472723,06/26,22333.75
+cus_rbn43zjox69i4n,Nicole,Hayes,nicole.hayes79@fenwayparts.biz,(720) 555-0190,1975-06-11,398-04-0000,18782 Dominguez Prairie Suite 099,Rebeccaville,WV,17588,343892847035191,03/30,12354.67
+cus_pz12c0i2gvcfh7,John,Jimenez,john.jimenez17@northpine-logistics.com,(501) 555-0132,1969-07-28,666-93-6627,295 Savage Lane,Rogersview,KS,80233,5351102587942661,10/26,13532.70
+cus_4urnuett8wnbog,Amber,Pitts,amberpitts12@kestrelmail.com,(896) 555-0158,1970-10-09,000-33-6870,49571 Neal Prairie Suite 328,Port Julieburgh,ID,76714,6011727566773494,11/28,3638.15
+cus_6x87g6j180d94h,Diana,Rodriguez,dianarodriguez22@northpine-logistics.com,(918) 555-0105,1969-04-04,000-01-3868,01984 Williams Roads Apt. 140,South Frankchester,HI,71336,346674207295252,09/28,17625.26
+cus_l9n2k4qhq3c0tb,Sandra,Hicks,sandra_hicks81@northpine-logistics.com,(201) 555-0196,1965-09-07,497-46-0000,489 Kimberly Island,Garnerchester,NV,98553,6011590318576681,06/27,8628.38
+cus_qi906ap1taanpj,Aaron,Medina,aaron.medina84@orchardline.io,(367) 555-0116,2003-05-07,666-51-2881,6212 Kevin Plain Suite 302,Jacksonbury,MI,58802,5548901043276656,10/26,7810.82
+cus_t21ml6fv3hcik0,Kelsey,Jackson,kelsey.jackson39@brasswick.co,(215) 555-0192,1989-06-16,000-90-3605,2292 John Extensions Apt. 869,Port Ronaldshire,DC,80049,5147128656238242,11/27,9725.99
+cus_utjlxn0fyr1z4w,Richard,Allen,richardallen69@kestrelmail.com,(854) 555-0198,1994-11-23,666-30-7810,461 Cody Plaza Suite 815,Zacharyfurt,OR,87305,5350408445624472,05/28,16104.26
+cus_b78v2ivbpabdub,Benjamin,Sheppard,benjamin.sheppard70@northpine-logistics.com,(302) 555-0174,1954-09-04,609-38-0000,7443 Hanson Place Apt. 829,North Rebecca,CO,88912,4323970790586992,01/26,23101.48

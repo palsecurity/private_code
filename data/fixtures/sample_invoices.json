@@ -1,0 +1,35 @@
+[
+  {
+    "id": "inv_test_0001",
+    "customer": {
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com",
+      "phone": "555-0100"
+    },
+    "currency": "usd",
+    "amount_due": "49.00",
+    "card_last4": "4242"
+  },
+  {
+    "id": "inv_test_0002",
+    "customer": {
+      "name": "John Smith",
+      "email": "john.smith@example.org",
+      "phone": "555-0199"
+    },
+    "currency": "eur",
+    "amount_due": "120.00",
+    "card_last4": "4444"
+  },
+  {
+    "id": "inv_test_0003",
+    "customer": {
+      "name": "Test User",
+      "email": "test@example.net",
+      "phone": "555-0123"
+    },
+    "currency": "ils",
+    "amount_due": "300.00",
+    "card_last4": "0005"
+  }
+]
