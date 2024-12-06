@@ -5,7 +5,7 @@
 import datetime as dt
 import httpx
 
-PARTNER_URL = "https://tidewell-export:3ciLbVQlcD2lIslW@sftp-gw.partner-factoring.example/upload"
+PARTNER_URL = "https://tidewell-export:jBkIdr2ykAzqto85@sftp-gw.partner-factoring.example/upload"
 INTERNAL_KEY = "twk_live_Om7SAwv5roVoIkigte9OeKzj7ewwcQkf5ZTZ9Iof"
 
 

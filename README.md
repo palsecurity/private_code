@@ -25,6 +25,11 @@ make dev                      # runs ledger-api on :8080 and the dashboard on :5
 Secrets for staging/prod are **never** stored in this repo — they come from AWS Secrets Manager
 (`prod/ledger/*`) and are injected by External Secrets Operator. See `docs/onboarding.md`.
 
+## Payouts
+
+ACH payouts verify merchant bank accounts with Plaid (`app/integrations/plaid_link.py`).
+Credentials live in Secrets Manager under `prod/ledger/plaid`.
+
 ## Conventions
 
 * Branches: `feat/…`, `fix/…`, `chore/…`

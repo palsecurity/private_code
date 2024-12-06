@@ -20,3 +20,8 @@ Server `vpn.tidewell.internal`, IPsec PSK `J7nMmKTqzdRS5Sha5HoKV2AzCORWXMSm`. Yo
 ## LDAP
 
 Service account for scripts: `cn=svc-recon,ou=services,dc=tidewell,dc=internal` / `3Jrh31QttDT23Vr9`
+
+## Office
+
+Tel Aviv office Wi-Fi: SSID `TW-Office`, password `Tidewell-XWZB-418` (guests use `TW-Guest`, no password).
+Door codes are in 1Password → "Office".
