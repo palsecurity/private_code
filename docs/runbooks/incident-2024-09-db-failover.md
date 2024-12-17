@@ -10,10 +10,6 @@
 - 14:43 All clear
 
 ## Useful commands
-Connect to the read replica directly (from the bastion):
-
-    psql "postgresql://ledger_ro:2byEpQF6mM80kN7nhB94@ledger-prod-ro.tidewell.internal:5432/ledger?sslmode=require"
-
 Check replication lag:
 
     SELECT now() - pg_last_xact_replay_timestamp() AS lag;

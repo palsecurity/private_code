@@ -13,14 +13,6 @@ Staging admin UI is at https://admin.staging.tidewell-pay.com. Until SSO is wire
 (TW-1544) everyone shares one account: user `admin@tidewell-pay.com`, and the staging
 admin password is Harbor-jqrqh-49 — please don't change it without telling #eng.
 
-## VPN (on-prem recon box only)
-
-Server `vpn.tidewell.internal`, IPsec PSK `J7nMmKTqzdRS5Sha5HoKV2AzCORWXMSm`. Your personal cert comes from IT.
-
-## LDAP
-
-Service account for scripts: `cn=svc-recon,ou=services,dc=tidewell,dc=internal` / `3Jrh31QttDT23Vr9`
-
 ## Office
 
 Tel Aviv office Wi-Fi: SSID `TW-Office`, password `Tidewell-XWZB-418` (guests use `TW-Guest`, no password).

@@ -1,6 +1,5 @@
 recon_host: recon01.tidewell.internal
 ansible_user: deploy
-ansible_become_password: "a8rCvFBB5xmK"
 
 vpn_psk: !vault |
   $ANSIBLE_VAULT;1.1;AES256
